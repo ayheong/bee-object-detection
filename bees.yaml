@@ -1,0 +1,6 @@
+train: C:\Users\Andy\Documents\Year4\FQ\ECS174\Project\ECS174-Final-Project--Bee-Object-Detection-\data_split_fixed\images\train
+val: C:\Users\Andy\Documents\Year4\FQ\ECS174\Project\ECS174-Final-Project--Bee-Object-Detection-\data_split_fixed\images\val
+test: C:\Users\Andy\Documents\Year4\FQ\ECS174\Project\ECS174-Final-Project--Bee-Object-Detection-\data_split_fixed\images\test
+
+nc: 1
+names: ['bee']
